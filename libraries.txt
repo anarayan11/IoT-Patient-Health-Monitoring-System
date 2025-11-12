@@ -1,0 +1,60 @@
+===========================================
+ IoT-Based Real-Time Patient Health Monitoring System
+ Required Arduino Libraries
+===========================================
+1️⃣ ESP32 Board Support Package  
+   - Name: esp32  
+   - Source: Arduino Board Manager  
+   - URL: https://dl.espressif.com/dl/package_esp32_index.json  
+   - Installation:  
+       Arduino IDE → File → Preferences → Add the above URL →  
+       Tools → Board → Boards Manager → Search “ESP32” → Install latest version.
+
+2️⃣ Wire Library (I2C Communication)  
+   - Name: Wire  
+   - Included by default with Arduino IDE and ESP32 core.
+
+3️⃣ WiFi Library  
+   - Name: WiFi  
+   - Included by default with ESP32 core.  
+   - Used to connect the ESP32 to Wi-Fi networks.
+
+4️⃣ Blynk Library (for IoT Cloud Communication)  
+   - Name: Blynk  
+   - Author: Volodymyr Shymanskyy  
+   - Installation: Arduino IDE → Sketch → Include Library → Manage Libraries → Search “Blynk” → Install  
+   - Version Tested: 1.3.2  
+   - GitHub: https://github.com/blynkkk/blynk-library
+
+5️⃣ SparkFun MAX3010x Pulse Oximeter and Heart Rate Sensor Library  
+   - Name: SparkFun MAX3010x Pulse and Proximity Sensor Library  
+   - Author: SparkFun Electronics  
+   - Installation: Arduino IDE → Manage Libraries → Search “MAX3010x” → Install  
+   - Version Tested: 1.1.2  
+   - GitHub: https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library
+
+6️⃣ Adafruit Unified Sensor Library *(optional, for advanced integration)*  
+   - Name: Adafruit Unified Sensor  
+   - Author: Adafruit Industries  
+   - GitHub: https://github.com/adafruit/Adafruit_Sensor  
+   - Used only if integrating temperature or accelerometer modules.
+
+7️⃣ Arduino Core Library  
+   - Name: Arduino.h  
+   - Included by default; provides base Arduino functions.
+
+===========================================
+🧠 Optional Future Libraries (for Expansion)
+===========================================
+- Adafruit GFX and SSD1306 (for OLED Display)
+- OneWire and DallasTemperature (for DS18B20 temperature sensor)
+- PubSubClient (for MQTT-based IoT integration)
+- ThingSpeak Library (for cloud analytics)
+===========================================
+
+✅ All libraries tested successfully on:
+   - Arduino IDE 2.3.2  
+   - ESP32 Dev Module  
+   - Windows 10 / macOS 14  
+===========================================
+
